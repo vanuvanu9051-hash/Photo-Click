@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#333333">
+  <ImageView android:id="@+id/photo" android:layout_width="match_parent"
+      android:layout_height="match_parent" android:scaleType="centerCrop"
+      android:contentDescription="Selected photo"/>
+  <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:layout_gravity="center" android:gravity="center" android:orientation="vertical">
+    <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="h:mm a" android:format24Hour="HH:mm"
+        android:textColor="#FFFFFF" android:textSize="42sp" android:textStyle="bold"
+        android:shadowColor="#000000" android:shadowRadius="8"/>
+    <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="EEE, d MMM" android:format24Hour="EEE, d MMM"
+        android:textColor="#FFFFFF" android:textSize="16sp"
+        android:shadowColor="#000000" android:shadowRadius="6"/>
+  </LinearLayout>
+</FrameLayout>
